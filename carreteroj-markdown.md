@@ -30,6 +30,7 @@ Pero en lingüística, algunos empezaron a darse cuenta de que la oración no pe
       - Los fenómenos que trascienden lo lingüístico
 
 
-Si lo desea, no dude en descargar el siguiente archivo pdf para ahondar más en las bases de la lingüística textual <http://cvc.cervantes.es/lengua/thesaurus/pdf/39/TH_39_123_371_0.pdf>.
-
 ![Esquema relacional](http://www.scielo.org.ve/img/fbpe/op/v20n43/art06fig1.jpg "La coherencia y la cohesión en el texto")
+
+
+Si lo desea, no dude en descargar el siguiente archivo pdf para ahondar más en las bases de la lingüística textual <http://cvc.cervantes.es/lengua/thesaurus/pdf/39/TH_39_123_371_0.pdf>.
