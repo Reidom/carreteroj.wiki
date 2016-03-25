@@ -10,4 +10,18 @@ Añadamos que _"correctamente"_ significa _"de acuerdo con las normas establecid
 
 ### La concepción de la realidad y la pragmática:
 
-Pero en lingüística, algunos empezaron a darse cuenta de que la oración no permitía explicar muchos fenómenos gramaticales; por ejemplo, los pronombres: ¿cuándo, cómo y por qué podemos utilizar pronombres en vez de sustantivos, o incluso de proposiciones, oraciones y hasta párrafos enteros? De ahí se empezó a identificar fenómenos gramaticales que necesitaban ir más allá de __la oración aislada__, y tener en cuenta lo que dicen otras oraciones anteriores o posteriores; incluso otras partes del texto, y hasta otros textos. E incluso se comprobó que en muchas ocasiones entender el uso de, por ejemplo, el artículo determinado, hacía necesario ir incluso más allá del lenguaje y hacer uso de lo que se suele denominar _"semántica enciclopédica"_ o _"conocimiento del mundo"_. La semántica estructural o generativa siempre rechazaron esa posibilidad, afirmando que a la lingüística le interesaba única y exclusivamente el _"significado lingüístico"_. Pero si para entender un elemento lingüístico necesitamos conocimiento que vaya más allá del _"estrictamente lingüístico"_, ¿por qué renunciar a la explicación para someternos a las limitaciones de lo "estrictamente lingüístico"? Sin duda, dar ese paso fue un cambio cualitativo importante en la lingüística; y escuelas actuales de diversos tipos aceptan la necesidad de _"ir más allá de lo lingüístico"_, aunque otras escuelas siguen `atrincheradas en la idea antigua`. 
+Pero en lingüística, algunos empezaron a darse cuenta de que la oración no permitía explicar muchos fenómenos gramaticales; por ejemplo, los pronombres: ¿cuándo, cómo y por qué podemos utilizar pronombres en vez de sustantivos, o incluso de proposiciones, oraciones y hasta párrafos enteros? De ahí se empezó a identificar fenómenos gramaticales que necesitaban ir más allá de __la oración aislada__, y tener en cuenta lo que dicen otras oraciones anteriores o posteriores; incluso otras partes del texto, y hasta otros textos. E incluso se comprobó que en muchas ocasiones entender el uso de, por ejemplo, el artículo determinado, hacía necesario ir incluso más allá del lenguaje y hacer uso de lo que se suele denominar _"semántica enciclopédica"_ o _"conocimiento del mundo"_. La semántica estructural o generativa siempre rechazaron esa posibilidad, afirmando que a la lingüística le interesaba única y exclusivamente el _"significado lingüístico"_. Pero si para entender un elemento lingüístico necesitamos conocimiento que vaya más allá del _"estrictamente lingüístico"_, ¿por qué renunciar a la explicación para someternos a las limitaciones de lo "estrictamente lingüístico"? Sin duda, dar ese paso fue un cambio cualitativo importante en la lingüística; y escuelas actuales de diversos tipos aceptan la necesidad de _"ir más allá de lo lingüístico"_, aunque otras escuelas siguen `atrincheradas en la idea antigua`.
+
+- Análisis del texto
+  - Ortodoxia
+    - Fenómenos lingüísticos
+    - Exclusión de:
+      - La pragmática
+      - La concepción de la realidad
+      - Las características situacionales
+      - Las características culturales
+      - Las características geográficas
+  - Ideas posteriores
+    - Es incluyente, y considera:
+      - Los fenómenos lingüísticos
+      - Los fenómenos que trascienden lo lingüístico
