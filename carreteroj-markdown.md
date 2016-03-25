@@ -34,3 +34,6 @@ Pero en lingüística, algunos empezaron a darse cuenta de que la oración no pe
 
 
 Si lo desea, no dude en descargar el siguiente archivo pdf para ahondar más en las bases de la lingüística textual <http://cvc.cervantes.es/lengua/thesaurus/pdf/39/TH_39_123_371_0.pdf>.
+
+
+___Esta es mi práctica 2 de LMWeb 2016.___
